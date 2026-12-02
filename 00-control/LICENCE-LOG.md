@@ -20,5 +20,15 @@ The gate: no tool is wired before its licence is read in full from its own repo.
 - micrograd — The MIT License (Andrej Karpathy)
 - llm.c — MIT License (Andrej Karpathy)
 
+## Cleared 2 Dec 2026 — third pass (owners confirmed by search first, then LICENSE read)
+- Wasmer — MIT License (wasmerio/wasmer)
+- Dagger — Apache License 2.0 (dagger/dagger)
+- Rekor — Apache License 2.0 (sigstore/rekor)
+- OpenSSF Scorecard — Apache License 2.0 (ossf/scorecard)
+- Graphiti — Apache License 2.0 (getzep/graphiti)
+- GPUStack — Apache License 2.0 (gpustack/gpustack)
+
+Running total: 16 of the 30 Tier 1+2 licences read and cleared by us, plus Flower and HyperFrames on record from the audits.
+
 ## Still owed
 Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
