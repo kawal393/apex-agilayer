@@ -1,6 +1,6 @@
 # STATUS — the workstation at full view
 
-Updated: 2 Dec 2026 (wiring day one).
+Updated: 2 Dec 2026 (wiring day one, licence gate + scientist design).
 
 ## Standing
 - Repo: kawal393/apex-agilayer — the empty September shell picked by the owner, repurposed as the workstation. Rename to apex-workstation and the flip to Private are the owner's own two-second moves in GitHub Settings; until he does them, this file says so plainly.
@@ -13,6 +13,14 @@ Updated: 2 Dec 2026 (wiring day one).
 
 ## Carded, not yet wired (licence + code check still owed, one by one)
 All 30 Tier 1 and Tier 2 tools have cards in their layer folders.
+
+## Licence gate (00-control/LICENCE-LOG.md)
+- 24 of 30 Tier 1+2 licences read from source and cleared; Flower and HyperFrames on record from the audits.
+- FLAGGED: AI Scientist — restricted Responsible-AI source licence. NOT USED.
+- Still owed: Flower (repo-level read), Autoresearch, Screenpipe, CUA, Hermes Agent, LiveTalking.
+
+## Designed, ours
+- APEX Scientist (04-research/apex-scientist.md) — our own 24-hour research agent, built from licence-cleared parts only: Docling intake, the Autoresearch experiment pattern, Temporal durable execution, Graphiti memory, and a seal-first PSI notebook (hypothesis sealed BEFORE the experiment runs). Build order: proof spine first, then the loop, then the Morning Ledger feed.
 
 ## Not yet
 - Smithery publish (Phase 1, next).
