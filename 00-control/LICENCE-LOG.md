@@ -12,5 +12,13 @@ The gate: no tool is wired before its licence is read in full from its own repo.
 - Flower (flwr) — Apache-2.0
 - HyperFrames — Apache-2.0
 
+## Cleared 2 Dec 2026 — second pass (read from each repo's own LICENSE file)
+- Firecracker — Apache License 2.0
+- SeaweedFS — Apache License 2.0
+- Hivemind — MIT License (Learning@home authors)
+- nanoGPT — MIT License (Andrej Karpathy)
+- micrograd — The MIT License (Andrej Karpathy)
+- llm.c — MIT License (Andrej Karpathy)
+
 ## Still owed
 Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
