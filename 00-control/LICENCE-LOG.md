@@ -1,0 +1,16 @@
+# LICENCE LOG — every licence actually read, with the date
+
+The gate: no tool is wired before its licence is read in full from its own repo. This log is the proof of reading.
+
+## Cleared 2 Dec 2026 (read from each repo's own LICENSE file)
+- Deno — MIT License (LICENSE.md, Copyright 2018-2026 the Deno authors)
+- Wasmtime — Apache License 2.0 (LICENSE)
+- Temporal — The MIT License (LICENSE, Temporal Technologies Inc. / Uber Technologies)
+- Docling — MIT License (LICENSE, The Docling Contributors)
+
+## Already on record from the verification audits, 2 Dec 2026
+- Flower (flwr) — Apache-2.0
+- HyperFrames — Apache-2.0
+
+## Still owed
+Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
