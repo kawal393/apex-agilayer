@@ -42,5 +42,13 @@ Running total: 21 of the 30 Tier 1+2 licences read and cleared by us, plus Flowe
 ## FLAGGED — the gate working
 - **AI Scientist (SakanaAI/AI-Scientist)** — its LICENSE is 'The AI Scientist Source Code License v1.0 (Dec 2025)', based on the Responsible AI Source Code License v1.1. That is a restricted source licence, not MIT/Apache. NO use of any kind until the full terms are read and ruled on. This is exactly why the gate exists.
 
+## Cleared 2 Dec 2026 — fifth pass
+- SGLang — Apache License 2.0 (sgl-project/sglang)
+- llama.cpp — MIT License (ggml-org/llama.cpp)
+- Strands Agents — Apache License 2.0 (strands-agents/sdk-python, LICENSE.APACHE)
+
+Running total: 24 of the 30 Tier 1+2 licences read and cleared by us, plus Flower and HyperFrames on record from the audits.
+Still owed: Flower (repo-level read), Autoresearch, Screenpipe, CUA, Hermes Agent, LiveTalking.
+
 ## Still owed
 Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
