@@ -65,3 +65,9 @@ All 30 Tier 1+2 licences have now been READ. 27 cleared (MIT or Apache-2.0). 3 f
 
 ## Still owed
 Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
+
+## The Next 20 — licence pass, 2 Dec 2026 (all read from source)
+Cleared: OpenHands MIT, SWE-agent MIT, Aider Apache-2.0, Crawl4AI Apache-2.0, Trigger.dev Apache-2.0, Kestra Apache-2.0, CrewAI MIT, DSPy MIT, Mem0 Apache-2.0, Unstructured Apache-2.0, Earthly MPL-2.0, Ray Apache-2.0.
+Cleared with care (copyleft): FFmpeg LGPL v2.1+ (some parts GPL by build flag), Mautic GPL, Garage AGPLv3.
+Flagged (split licences — map before use): Activepieces, Windmill (Apache/AGPL split), PostHog, GrowthBook.
+Flagged (source-available, not open): Dragonfly (DSAL).

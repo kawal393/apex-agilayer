@@ -60,3 +60,7 @@
 Reserved by layer. Filled only from the King of Asymmetries mining
 (~/workspace/your_files/king-of-asymmetries) after the same first-hand
 verification Tier 1 passed. An open slot is a structure, never a claim.
+
+## Tier 4 — THE NEXT 20 (mined from all three ChatGPT lists at the owner's order, 2 Dec 2026; every one existence-verified and licence-read the same day)
+51. OpenHands (08) MIT cleared — 52. SWE-agent (08) MIT cleared — 53. Aider (08) Apache cleared — 54. Crawl4AI (04) Apache cleared — 55. Activepieces (03) SPLIT, flagged — 56. Trigger.dev (03) Apache cleared — 57. Kestra (03) Apache cleared — 58. Windmill (03) SPLIT Apache/AGPL, flagged — 59. CrewAI (08) MIT cleared — 60. DSPy (08) MIT cleared — 61. Mem0 (08) Apache cleared — 62. Unstructured (04) Apache cleared — 63. FFmpeg (11) LGPL/GPL, cleared with care — 64. PostHog (10) SPLIT, flagged — 65. GrowthBook (10) SPLIT, flagged — 66. Mautic (10) GPL, cleared with care — 67. Earthly (03) MPL-2.0 cleared — 68. Garage (07) AGPLv3, cleared with care — 69. Dragonfly (07) source-available, flagged — 70. Ray (01) Apache cleared.
+Count: 12 clean-cleared, 3 copyleft cleared-with-care, 4 split flagged, 1 source-available flagged.
