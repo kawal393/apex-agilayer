@@ -14,10 +14,9 @@ Updated: 2 Dec 2026 (wiring day one, licence gate + scientist design).
 ## Carded, not yet wired (licence + code check still owed, one by one)
 All 30 Tier 1 and Tier 2 tools have cards in their layer folders.
 
-## Licence gate (00-control/LICENCE-LOG.md)
-- 24 of 30 Tier 1+2 licences read from source and cleared; Flower and HyperFrames on record from the audits.
-- FLAGGED: AI Scientist — restricted Responsible-AI source licence. NOT USED.
-- Still owed: Flower (repo-level read), Autoresearch, Screenpipe, CUA, Hermes Agent, LiveTalking.
+## Licence gate (00-control/LICENCE-LOG.md) — COMPLETE, 2 Dec 2026
+- All 30 Tier 1+2 licences READ from source. 27 cleared (MIT or Apache-2.0).
+- 3 FLAGGED and held out: AI Scientist (restricted Responsible-AI source licence — NOT USED, replaced by APEX Scientist), Screenpipe (commercial licence), Autoresearch (no licence file exists — pattern only, never its code).
 
 ## Designed, ours
 - APEX Scientist (04-research/apex-scientist.md) — our own 24-hour research agent, built from licence-cleared parts only: Docling intake, the Autoresearch experiment pattern, Temporal durable execution, Graphiti memory, and a seal-first PSI notebook (hypothesis sealed BEFORE the experiment runs). Build order: proof spine first, then the loop, then the Morning Ledger feed.
