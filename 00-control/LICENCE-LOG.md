@@ -50,5 +50,18 @@ Running total: 21 of the 30 Tier 1+2 licences read and cleared by us, plus Flowe
 Running total: 24 of the 30 Tier 1+2 licences read and cleared by us, plus Flower and HyperFrames on record from the audits.
 Still owed: Flower (repo-level read), Autoresearch, Screenpipe, CUA, Hermes Agent, LiveTalking.
 
+## Cleared 2 Dec 2026 — sixth pass (the last of the 30)
+- Flower — Apache License 2.0 (adap/flower, repo-level read)
+- LiveTalking — Apache License 2.0 (lipku/LiveTalking)
+- Hermes Agent — MIT License (NousResearch/hermes-agent)
+- CUA — MIT License (trycua/cua, LICENSE.md)
+
+## FLAGGED — two more catches by the gate
+- **Screenpipe (screenpipe/screenpipe)** — LICENSE.md is a 'Screenpipe Commercial License' (Negentropy Labs, Inc.), not an open licence. No use until the full commercial terms are read and ruled on.
+- **Autoresearch (karpathy/autoresearch)** — NO licence file exists in the repo. No file means no permission by default. The APEX Scientist design uses the loop pattern only, never this code.
+
+## Final state of the gate, 2 Dec 2026
+All 30 Tier 1+2 licences have now been READ. 27 cleared (MIT or Apache-2.0). 3 flagged and held: AI Scientist (restricted source licence), Screenpipe (commercial licence), Autoresearch (no licence file). Nothing flagged enters the workstation.
+
 ## Still owed
 Every other carded tool: licence read at its wiring turn, one by one. A tool whose licence fails our terms does not enter — it is marked REJECTED here, with the reason.
